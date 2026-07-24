@@ -1,0 +1,118 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+  --color-outline: #6f7881;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary: #00628f;
+  --color-inverse-on-surface: #f0f0f3;
+  --color-on-primary-fixed-variant: #004b70;
+  --color-inverse-surface: #2f3133;
+  --color-on-primary: #ffffff;
+  --color-on-secondary: #ffffff;
+  --color-on-surface: #1a1c1e;
+  --color-outline-variant: #bec8d2;
+  --color-surface-variant: #e2e2e5;
+  --color-error-container: #ffdad6;
+  --color-surface-container: #eeeef0;
+  --color-secondary: #bb0017;
+  --color-surface-bright: #f9f9fc;
+  --color-surface: #f9f9fc;
+  --color-on-primary-container: #fcfcff;
+  --color-on-secondary-fixed-variant: #93000f;
+  --color-error: #ba1a1a;
+  --color-tertiary: #3f6700;
+  --color-on-secondary-fixed: #410003;
+  --color-surface-container-high: #e8e8ea;
+  --color-primary-fixed-dim: #8ccdff;
+  --color-secondary-container: #e0282c;
+  --color-secondary-fixed-dim: #ffb3ac;
+  --color-on-tertiary-container: #f9ffea;
+  --color-primary-container: #007cb4;
+  --color-primary-fixed: #cae6ff;
+  --color-on-surface-variant: #3f4850;
+  --color-surface-dim: #dadadc;
+  --color-surface-tint: #006493;
+  --color-on-error-container: #93000a;
+  --color-on-tertiary-fixed: #102000;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary-fixed: #001e2f;
+  --color-surface-container-low: #f3f3f6;
+  --color-tertiary-fixed-dim: #9cd850;
+  --color-inverse-primary: #8ccdff;
+  --color-surface-container-highest: #e2e2e5;
+  --color-tertiary-container: #518200;
+  --color-on-secondary-container: #fffbff;
+  --color-secondary-fixed: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-fixed-variant: #304f00;
+  --color-tertiary-fixed: #b7f569;
+  --color-on-background: #1a1c1e;
+  --color-background: #f9f9fc;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+
+  --spacing-unit: 4px;
+  --spacing-container-max-width: 1280px;
+  --spacing-gutter-mobile: 16px;
+  --spacing-gutter-desktop: 24px;
+  --spacing-margin-mobile: 16px;
+  --spacing-margin-desktop: 40px;
+
+  --font-headline-xl: 'Montserrat', sans-serif;
+  --font-headline-lg: 'Montserrat', sans-serif;
+  --font-headline-lg-mobile: 'Montserrat', sans-serif;
+  --font-label-sm: 'Montserrat', sans-serif;
+  --font-headline-md: 'Montserrat', sans-serif;
+  --font-body-sm: 'Montserrat', sans-serif;
+  --font-body-md: 'Montserrat', sans-serif;
+  --font-label-lg: 'Montserrat', sans-serif;
+  --font-body-lg: 'Montserrat', sans-serif;
+
+  --text-headline-xl: 48px;
+  --text-headline-xl--line-height: 56px;
+  --text-headline-xl--letter-spacing: -0.02em;
+  --text-headline-xl--font-weight: 700;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--letter-spacing: -0.01em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 24px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.04em;
+  --text-label-sm--font-weight: 500;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--font-weight: 600;
+
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.01em;
+  --text-label-lg--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+}
